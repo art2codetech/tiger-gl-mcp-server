@@ -1,13 +1,13 @@
 {
-  "name": "@tigerdata/tiger-gh-mcp-server",
+  "name": "@tigerdata/airweave-mcp-server",
   "version": "0.1.0",
-  "description": "MCP server to pull status from GitHub",
+  "description": "MCP server for Airweave context retrieval and semantic search",
   "license": "UNLICENSED",
   "author": "TigerData",
   "homepage": "https://tigerdata.com",
   "type": "module",
   "bin": {
-    "tiger-gh-mcp-server": "dist/index.js"
+    "airweave-mcp-server": "dist/index.js"
   },
   "files": [
     "dist"
@@ -22,8 +22,7 @@
     "inspector": "npx @modelcontextprotocol/inspector"
   },
   "dependencies": {
-    "@octokit/plugin-throttling": "^11.0.1",
-    "@octokit/rest": "^22.0.1",
+    "@airweave/sdk": "^0.3.54",
     "@tigerdata/mcp-boilerplate": "^0.4.0",
     "dotenv": "^17.2.0",
     "zod": "^3.23.8"

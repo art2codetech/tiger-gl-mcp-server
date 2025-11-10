@@ -1,15 +1,9 @@
-import { getRecentPRsInvolvingUserFactory } from './getRecentPRsInvolvingUser.js';
-import { getRecentCommitsFactory } from './getRecentCommits.js';
-import { getUsersFactory } from './getUsers.js';
-import { getPullRequestFactory } from './getPullRequest.js';
-import { searchRepoCode } from './searchRepoCode.js';
-import { findRepos } from './findRepos.js';
+import { searchCollections } from './searchCollections.js';
+import { listCollections } from './listCollections.js';
+import { getCollection } from './getCollection.js';
 
 export const apiFactories = [
-  findRepos,
-  getRecentPRsInvolvingUserFactory,
-  getRecentCommitsFactory,
-  getUsersFactory,
-  getPullRequestFactory,
-  searchRepoCode,
+  searchCollections,
+  listCollections,
+  getCollection,
 ] as const;
